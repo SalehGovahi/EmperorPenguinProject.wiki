@@ -96,6 +96,8 @@ I should add that webserver runs at localhost:8000
 6. ### Using Grafana and make a dashboard with metrics of imgproxy
 7. ### Configuring Nginx in way that user should use password to access the user interfaces.
 
+To do all task mentioned I defined 2 port for imgproxy (8080 for normal running and 8081 for its metrics). After that I defiend prometheus job in prometheus.yml listens port 8081. Finally in grafana I set its datasource to listens port prometheus:9090 and after login to grafana panel import its related dashboard to see imgproxy metrics
+
 Thanks for your reading a lot . Send your feedbacks and suggestions to improve the project via these mentioned ways. Thanks again
 
 [Telegram](https://t.me/SalehGovahi) | [Github](https://github.com/SalehGovahi) | [Email](mailto:saleh.govahi@gmail.com)
